@@ -1,0 +1,110 @@
+{
+  "type": "openai",
+  "displayName": "OpenAI",
+  "logoIconUrl": "http://localhost:4020/openai-logo.svg",
+  "badgeIconUrl": "http://localhost:4020/openai-badge.svg",
+  "category": "ai",
+  "baseLocationUrl": "http://localhost:4020",
+  "locations": {
+    "install": {
+      "description": [
+        "Integrating OpenAI into your marketing workflow accelerates content creation and enhances results. It comes with built-in prompts that enable you to create personalized versions of the given content, consolidate long texts, add missing details to short ones, and generate brand-new pieces based on inputs from external links. Additionally, you have the flexibility to add new prompts or customize existing ones according to your team's requirements."
+      ],
+      "informationUrl": "https://docs.uniform.app/docs/guides/composition/generative-ai#configure-open-ai"
+    },
+    "settings": {
+      "url": "/settings"
+    },
+    "ai": {
+      "generateUrl": "/ai",
+      "metadataUrl": "/ai-metadata",
+      "prompts": [
+        {
+          "id": "a62998ac-bf05-4dea-ba63-9807ab0e867c",
+          "name": "Ask ChatGPT",
+          "text": "${prompt}. Do not repeat my question and do not include phrases like 'Sure, here's your answer:'.",
+          "data": {
+            "arguments": {
+              "prompt": {
+                "type": "text",
+                "displayName": "Prompt",
+                "helpText": "",
+                "default": ""
+              }
+            },
+            "metadata": {}
+          },
+          "parameterTypes": ["text"]
+        },
+        {
+          "id": "5d2bc77d-19ca-448f-af06-52efa04a9c1e",
+          "name": "Make text shorter",
+          "text": "Make the following text shorter, 250 characters maximum: ${$value}",
+          "data": {
+            "arguments": {},
+            "metadata": {}
+          },
+          "parameterTypes": ["text"]
+        },
+        {
+          "id": "036a2cca-7761-4196-87f4-dfaa01f9b7a9",
+          "name": "Make text longer",
+          "text": "Calculate how many characters there are in my text, and rewrite the text to make it longer, but no longer than 3 times more characters. Don't tell me how many characters are there, only respond with the result text. My text: ${$value}",
+          "data": {
+            "arguments": {},
+            "metadata": {}
+          },
+          "parameterTypes": ["text"]
+        },
+        {
+          "id": "75f23143-22d2-4933-95b5-512d908d8ee5",
+          "name": "Personalize for given audience",
+          "text": "You are an experienced marketer. Rewrite the text below for target audience of ${$audience}. Your answer must be not longer than 100 characters: ${$value}",
+          "data": {
+            "arguments": {},
+            "metadata": {}
+          },
+          "parameterTypes": ["text"]
+        },
+        {
+          "id": "b6e68bc1-6a48-4ab0-8f2e-be9cb91bba3d",
+          "name": "Generate image from topic",
+          "text": "Generate an image based on the topic below. Here's the topic: ${topic}",
+          "data": {
+            "arguments": {
+              "topic": {
+                "type": "text",
+                "displayName": "Topic",
+                "helpText": "Describe the image to be generated, explain desired image style, details of the object and the environment",
+                "default": ""
+              }
+            }
+          },
+          "parameterTypes": ["asset"]
+        },
+        {
+          "id": "58d25a3b-f588-443f-a727-d8c40bb370c8",
+          "name": "Generate image from topic (color)",
+          "text": "Generate an image based on the topic below. The primary color in the image should be ${color}. Here's the topic: ${topic}",
+          "data": {
+            "arguments": {
+              "color": {
+                "type": "text",
+                "displayName": "Color",
+                "helpText": "The primary color in the image",
+                "default": ""
+              },
+              "topic": {
+                "type": "text",
+                "displayName": "Topic",
+                "helpText": "Describe the image to be generated, explain desired image style, details of the object and the environment",
+                "default": ""
+              }
+            }
+          },
+          "parameterTypes": ["asset"]
+        }
+      ]
+    }
+  }
+}

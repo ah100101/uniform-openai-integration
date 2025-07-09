@@ -1,0 +1,37 @@
+{
+  "type": "openai-tms",
+  "displayName": "AI Translation",
+  "logoIconUrl": "https://openai.mesh.uniform.app/translate.svg",
+  "badgeIconUrl": "https://openai.mesh.uniform.app/translate.svg",
+  "category": "translation",
+  "baseLocationUrl": "https://openai.mesh.uniform.app",
+  "locations": {
+    "install": {
+      "description": [
+        "Accelerate the translation of your content with this AI translation integration, allowing you to translate compositions and entries with a single click using Generative AI technology from OpenAI.",
+        "You can customize the prompt to optimize the translation results based on your use cases and requirements."
+      ],
+      "informationUrl": "https://docs.uniform.app/docs/integrations/translation-management/ai-translation"
+    },
+    "settings": {
+      "url": "/settings-tms"
+    },
+    "canvas": {
+      "parameterTypes": [],
+      "editorTools": {
+        "composition": {
+          "url": "/canvasEditorTools/translation"
+        },
+        "componentPattern": {
+          "url": "/canvasEditorTools/translation"
+        },
+        "entry": {
+          "url": "/canvasEditorTools/translation"
+        },
+        "entryPattern": {
+          "url": "/canvasEditorTools/translation"
+        }
+      }
+    }
+  }
+}
